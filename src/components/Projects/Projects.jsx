@@ -1,7 +1,7 @@
 import React, { forwardRef } from 'react'
 import Card from '../Card/Card'
 import './Projects.css'
-import gemini from '../../assets/gemini.png'
+import gemini from '../../assets/Gemini.png'
 import zypit from '../../assets/zypit.png'
 import portfolio from '../../assets/portfolio.png'
 import { useGSAP } from '@gsap/react'
